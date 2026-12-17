@@ -21,7 +21,7 @@ func _process(delta: float) -> void:
 size = Vector2(115, 116)
 
 [node name="CharacterBody2D" type="Node2D" unique_id=1047002410]
-position = Vector2(374, 292)
+position = Vector2(184, 292)
 script = SubResource("GDScript_0e48y")
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1993004540]
